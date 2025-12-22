@@ -15,10 +15,15 @@ public class MainActivity extends AppCompatActivity {
     Button btn;
     int Cuont =0;
     boolean flag = true;
-    public void clicked(View view){
-        Cuont++;
-        btn.settext("This is a click number:" + Count);
+
+    for(int i=0;i>=6;i++){
+        public void clicked (View view){
+            Cuont++;
+            btn.settext("This is a click number:" + Count);
+        }
     }
+    btn.settext("Enough to click. Go to new start!");
+
 
     @Override
     protected void onCreate(Bundle savedInstanceState) {
