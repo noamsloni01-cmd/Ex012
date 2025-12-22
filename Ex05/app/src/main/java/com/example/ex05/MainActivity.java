@@ -13,7 +13,12 @@ import androidx.core.view.WindowInsetsCompat;
 public class MainActivity extends AppCompatActivity {
 
     Button btn;
+    int Cuont =0;
     boolean flag = true;
+    public void clicked(View view){
+        Cuont++;
+        btn.settext("This is a click number:" + Count);
+    }
 
     @Override
     protected void onCreate(Bundle savedInstanceState) {
@@ -22,14 +27,12 @@ public class MainActivity extends AppCompatActivity {
 
         btn = findViewById(R.id.btn);
     }
-
-
-    public void clicked(View view) {
-        if (flag) {
-            btn.setText("oh, yea,I've been clicked");
-        } else {
-            btn.setText("Click me !");
-        }
-        flag = !flag;
-    }
+    //public void clicked(View view) {
+        //if (flag) {
+          //  btn.setText("oh, yea,I've been clicked");
+        //} else {
+          //  btn.setText("Click me !");
+        //}
+        //flag = !flag;
+   // }
 }
