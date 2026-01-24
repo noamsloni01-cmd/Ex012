@@ -25,16 +25,16 @@ public class MainActivity extends AppCompatActivity {
 
             public void onClick(View v) {
                 clickCount++;
-                if (clickCount > 6) {
-                    clickCount = 1;
-                }if (clickCount >= 6) {
-                    textView.setText("Enough to click. Go to new start! " + clickCount);
-                } else {
-                    textView.setText("This is a click number: " + clickCount);
+                textView.setText("This is a click number: " + clickCount);
+                if(clickCount %7 ==0){
+                    button.setText("BOOM !");
+                }else{
+                    button.setText("Click me");
                 }
             }
         });
     }
 }
+
 
 
