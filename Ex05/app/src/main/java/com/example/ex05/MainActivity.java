@@ -16,28 +16,7 @@ public class MainActivity extends AppCompatActivity {
     int Cuont =0;
     boolean flag = true;
 
-    for(int i=0;i>=6;i++){
-        public void clicked (View view){
-            Cuont++;
-            btn.settext("This is a click number:" + Count);
-        }
+    public void clicked (View view){
+
     }
-    btn.settext("Enough to click. Go to new start!");
-
-
-    @Override
-    protected void onCreate(Bundle savedInstanceState) {
-        super.onCreate(savedInstanceState);
-        setContentView(R.layout.activity_main);
-
-        btn = findViewById(R.id.btn);
-    }
-    //public void clicked(View view) {
-        //if (flag) {
-          //  btn.setText("oh, yea,I've been clicked");
-        //} else {
-          //  btn.setText("Click me !");
-        //}
-        //flag = !flag;
-   // }
 }
