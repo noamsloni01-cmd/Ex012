@@ -22,11 +22,19 @@ public class MainActivity extends AppCompatActivity {
 
         button.setOnClickListener(new View.OnClickListener() {
             @Override
+
             public void onClick(View v) {
                 clickCount++;
-                textView.setText("This is a click number: " + clickCount);
+                if (clickCount > 6) {
+                    clickCount = 1;
+                }if (clickCount >= 6) {
+                    textView.setText("Enough to click. Go to new start! " + clickCount);
+                } else {
+                    textView.setText("This is a click number: " + clickCount);
+                }
             }
         });
     }
 }
+
 
