@@ -9,21 +9,24 @@ import androidx.appcompat.app.AppCompatActivity;
 
 public class MainActivity extends AppCompatActivity {
 
+    public TextView textView;
+    public int clickCount = 0;
+
     @Override
     protected void onCreate(Bundle savedInstanceState) {
         super.onCreate(savedInstanceState);
         setContentView(R.layout.activity_main);
 
         Button button = findViewById(R.id.myButton);
-        TextView textView = findViewById(R.id.myText);
+        textView = findViewById(R.id.myText);
 
         button.setOnClickListener(new View.OnClickListener() {
             @Override
             public void onClick(View v) {
-                if (textView.getText().toString().isEmpty()) {
-                    textView.setText("Oh, yea, I’ve been clicked!");
-                }
+                clickCount++;
+                textView.setText("This is a click number: " + clickCount);
             }
         });
     }
 }
+
